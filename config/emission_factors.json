@@ -1,0 +1,7 @@
+{
+  "electricity_kg_per_kwh": 0.475,
+  "gasoline_kg_per_km": 0.192,
+  "lpg_kg_per_kg": 3.0,
+  "beef_kg_per_serving": 5.0,
+  "rice_kg_per_serving": 1.2
+}
